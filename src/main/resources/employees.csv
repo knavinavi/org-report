@@ -1,0 +1,11 @@
+id,name,managerId,salary
+1,CEO,,300000
+2,Alice,1,150000
+3,Bob,1,160000
+4,Charlie,2,90000
+5,Diana,2,85000
+6,Evan,3,70000
+7,Fred,3,60000
+8,Gina,4,50000
+9,Hank,5,45000
+10,Ian,7,40000
